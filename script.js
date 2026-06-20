@@ -26,7 +26,7 @@ function createFloating() {
     element.textContent = floatingElements[Math.floor(Math.random() * floatingElements.length)];
     element.style.left = Math.random() * 100 + 'vw';
     element.style.top = Math.random() * 100 + 'vh';
-    element.style.fontSize = (Math.random() * 20 + 20) + 'px';
+    element.style.fontSize = (Math.random() * 10 + 10) + 'px';
     document.body.appendChild(element);
 
     gsap.to(element, {

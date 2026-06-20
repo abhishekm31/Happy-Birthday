@@ -21,7 +21,7 @@
         gif: "gif2.gif"
     },
     { 
-        text: "Stay the amazing girl you are—always spreading positivity around. Have the happiest year ahead! 🥳 ", 
+        text: "Stay the amazing girl you are, always spreading positivity around. Have the happiest year ahead! 🥳 ", 
         emoji: "🌟",
         gif: "gif2.gif"
     } 
@@ -128,12 +128,12 @@ function createFloatingElement() {
     element.textContent = elements[Math.floor(Math.random() * elements.length)];
     element.style.left = Math.random() * window.innerWidth + 'px';
     element.style.top = Math.random() * window.innerHeight + 'px';
-    element.style.fontSize = (Math.random() * 20 + 10) + 'px';
+    element.style.fontSize = (Math.random() * 50 + 50) + 'px';
     document.body.appendChild(element);
 
     gsap.to(element, {
         y: -500,
-        duration: Math.random() * 10 + 10,
+        duration: Math.random() * 1000 + 100,
         opacity: 0,
         onComplete: () => element.remove()
     });
